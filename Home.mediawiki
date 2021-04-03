@@ -2,9 +2,12 @@
 
 <h2>Getting started</h2>
 [[Building on Linux]]
+
 [[Building on Windows]]
+
 [[Example Programs]]
 
 <h2>Architecture</h2>
 [[Clusters, Shards and Guilds]]
+
 [[Thread model]]
