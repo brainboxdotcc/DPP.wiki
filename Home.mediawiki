@@ -6,7 +6,7 @@
 * [[Example Programs]]
 
 <h2>Reference</h2>
-* [Doxygen Reference|https://brainbox.cc/dppdocs/]
+* [[Doxygen Reference|https://brainbox.cc/dppdocs/]]
 * [[REST Call Coverage]]
 * [[Event Coverage]]
 
