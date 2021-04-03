@@ -1,7 +1,10 @@
 
 ## Audit Logs
+
 [ ]	Get Guild Audit Log
+
 ## Channel
+
 [ ]	Get Channel
 [x]	Modify Channel
 [x]	Delete/Close Channel
@@ -29,13 +32,17 @@
 [ ]	Delete Pinned Channel Message
 [ ]	Group DM Add Recipient
 [ ]	Group DM Remove Recipient
+
 ## Emoji
+
 [ ]	List Guild Emojis
 [ ]	Get Guild Emoji
 [ ]	Create Guild Emoji
 [ ]	Modify Guild Emoji
 [ ]	Delete Guild Emoji
+
 ## Guild
+
 [x]	Create Guild
 [ ]	Get Guild
 [ ]	Get Guild Preview
@@ -75,10 +82,14 @@
 [ ]	Get Guild Widget
 [ ]	Get Guild Vanity URL
 [ ]	Get Guild Widget Image
+
 ## Invite
+
 [ ]	Get Invite
 [ ]	Delete Invite
+
 ## Template
+
 [ ]	Get Template
 [ ]	Create Guild from Template
 [ ]	Get Guild Templates
@@ -86,7 +97,9 @@
 [ ]	Sync Guild Template
 [ ]	Modify Guild Template
 [ ]	Delete Guild Template
+
 ## User
+
 [ ]	Usernames and Nicknames
 [ ]	Get Current User
 [ ]	Get User
@@ -97,9 +110,13 @@
 [ ]	Create DM
 [ ]	Create Group DM
 [ ]	Get User Connections
+
 ## Voice
+
 [ ]	List Voice Regions
+
 ## Webhook
+
 [ ]	Create Webhook
 [ ]	Get Channel Webhooks
 [ ]	Get Guild Webhooks
