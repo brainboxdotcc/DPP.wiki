@@ -1,14 +1,10 @@
-# Welcome to the D++ wiki!
+<h1>Welcome to the D++ wiki!</h1>
 
-## Getting started
+<h2>Getting started</h2>
 [[Building on Linux]]
 [[Building on Windows]]
 [[Example Programs]]
 
-## Events
-
-## Methods
-
-## Architecture
+<h2>Architecture</h2>
 [[Clusters, Shards and Guilds]]
 [[Thread model]]
