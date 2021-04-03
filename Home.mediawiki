@@ -6,9 +6,9 @@
 * [[Example Programs]]
 
 <h2>Reference</h2>
-* [[Classes]]
-* [[Discord Events]]
-* [[Discord REST Calls]]
+* [C++ Doxygen Reference](https://brainbox.cc/dppdocs/)
+* [[REST Call Coverage]]
+* [[Event Coverage]]
 
 <h2>Architecture</h2>
 * [[Clusters, Shards and Guilds]]
