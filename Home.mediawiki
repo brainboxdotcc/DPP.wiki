@@ -1,13 +1,15 @@
 <h1>Welcome to the D++ wiki!</h1>
 
 <h2>Getting started</h2>
-[[Building on Linux]]
+* [[Building on Linux]]
+* [[Building on Windows]]
+* [[Example Programs]]
 
-[[Building on Windows]]
-
-[[Example Programs]]
+<h2>Reference</h2>
+* [[Classes]]
+* [[Discord Events]]
+* [[Discord REST Calls]]
 
 <h2>Architecture</h2>
-[[Clusters, Shards and Guilds]]
-
-[[Thread model]]
+* [[Clusters, Shards and Guilds]]
+* [[Thread model]]
