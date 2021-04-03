@@ -6,6 +6,7 @@ __Instructions here are subject to change!__
 2. Download and install cmake from [here](https://cmake.org/download/) and install it to the system path.
 3. Download windows version of git [here](https://git-scm.com/download/win) install it to your path.
 3. Download the latest windows build of OpenSSL (64-Bit) [from here](https://slproweb.com/products/Win32OpenSSL.html). Be sure to install the **full** (not light) version from an MSI file (see image).
+[[images/ssl_download.png]]
 4. Open a command prompt window.
 5. Change to the directory where you want to clone the sources.
 6. Issue the command: `git clone https://github.com/brainboxdotcc/DPP.git`
