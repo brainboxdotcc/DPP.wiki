@@ -11,12 +11,15 @@ __Instructions here are subject to change!__
 6. Issue the command: `git clone https://github.com/brainboxdotcc/DPP.git`
 7. Issue the command: `cd DPP`
 8. Issue the command: `mkdir build`
-9. Issue the command: `cmake -DCMAKE_WINDOWS_EXPORT_ALL_SYMBOLS=TRUE -DBUILD_SHARED_LIBS=TRUE ..`
+9. Issue the command: `cmake -DCMAKE_WINDOWS_EXPORT_ALL_SYMBOLS=TRUE -DBUILD_SHARED_LIBS=TRUE ..`:
 10. `cmake` will output information, if this succeeds this data will end with `--- Build files have been written to ...`
+[[images/cmake.png]]
 11. Open your build folder (where you just ran `cmake` in windows explorer, double click `test.sln` to open the project in Visual Studio 2019
 12. In the solution explorer, right click on the `dpp` project in the solution, choose `properties` (the bottom-most option), and go to `VC++ Directories`.
 13. Under `Library Directories` add `;C:\Program Files\OpenSSL-Win64\lib\VC` to the end of the value so it should read `$(VC_LibraryPath_x64);$(WindowsSDK_LibraryPath_x64);C:\Program Files\OpenSSL-Win64\lib\VC`.
+[[images/libdirs.png]]
 14. Build the entire solution
-15. The project should build, but cannot run. Search for the file `spdlogd.dll` within the build directory, and copy or move it to the same directory as `test.exe` and `dpp.dll`
+15. The project should build, but cannot run yet. Search for the file `spdlogd.dll` within the build directory, and copy or move it to the same directory as `test.exe` and `dpp.dll`
 16. Build a `config.json` file in the directory above the `test.exe` containing a valid bot token and shard count.
 17. Start the test bot!
+[[images/runbot.png]]
