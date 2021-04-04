@@ -63,7 +63,7 @@
 * [ ]	Get Guild Ban
 * [ ]	Create Guild Ban
 * [ ]	Remove Guild Ban
-* [ ]	Get Guild Roles
+* [x]	Get Guild Roles
 * [x]	Create Guild Role
 * [x]	Modify Guild Role Positions
 * [x]	Modify Guild Role
