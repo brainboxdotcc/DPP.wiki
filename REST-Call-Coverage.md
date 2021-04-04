@@ -8,7 +8,7 @@
 * [x]	Get Channel
 * [x]	Modify Channel
 * [x]	Delete/Close Channel
-* [ ]	Get Channel Messages
+* [x]	Get Channel Messages
 * [x]	Get Channel Message
 * [x]	Create Message
 * [ ]	Crosspost Message
