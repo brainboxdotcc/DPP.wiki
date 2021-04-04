@@ -100,9 +100,8 @@
 
 ## User
 
-* [ ]	Usernames and Nicknames
-* [ ]	Get Current User
-* [ ]	Get User
+* [x]	Get Current User
+* [x]	Get User
 * [ ]	Modify Current User
 * [ ]	Get Current User Guilds
 * [ ]	Leave Guild
