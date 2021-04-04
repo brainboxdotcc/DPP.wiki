@@ -16,8 +16,8 @@
 * [x]	Delete Own Reaction
 * [x]	Delete User Reaction
 * [x]	Get Reactions
-* [ ]	Delete All Reactions
-* [ ]	Delete All Reactions for Emoji
+* [x]	Delete All Reactions
+* [x]	Delete All Reactions for Emoji
 * [x]	Edit Message
 * [x]	Delete Message
 * [ ]	Bulk Delete Messages
