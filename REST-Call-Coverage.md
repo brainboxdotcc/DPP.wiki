@@ -103,7 +103,7 @@
 * [x]	Get Current User
 * [x]	Get User
 * [ ]	Modify Current User
-* [ ]	Get Current User Guilds
+* [x]	Get Current User Guilds
 * [ ]	Leave Guild
 * [ ]	Get User DMs
 * [ ]	Create DM
