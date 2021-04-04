@@ -21,7 +21,7 @@
 * [x]	Edit Message
 * [x]	Delete Message
 * [x]	Bulk Delete Messages
-* [ ]	Edit Channel Permissions
+* [x]	Edit Channel Permissions
 * [ ]	Get Channel Invites
 * [ ]	Create Channel Invite
 * [ ]	Delete Channel Permission
