@@ -10,7 +10,7 @@ __Instructions here are subject to change!__
 5. Change to the directory where you want to clone the sources.
 6. Issue the command: `git clone https://github.com/brainboxdotcc/DPP.git`
 7. Issue the command: `cd DPP`
-8. Issue the command: `mkdir build`
+8. Issue the command: `mkdir build` followed by `cd build`
 9. Issue the command: `cmake -DCMAKE_WINDOWS_EXPORT_ALL_SYMBOLS=TRUE -DBUILD_SHARED_LIBS=TRUE ..`:
 10. `cmake` will output information, if this succeeds this data will end with `--- Build files have been written to ...`
 [[images/cmake.png]]
