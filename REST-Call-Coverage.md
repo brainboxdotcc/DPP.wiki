@@ -11,11 +11,11 @@
 * [x]	Get Channel Messages
 * [x]	Get Channel Message
 * [x]	Create Message
-* [ ]	Crosspost Message
-* [ ]	Create Reaction
-* [ ]	Delete Own Reaction
-* [ ]	Delete User Reaction
-* [ ]	Get Reactions
+* [x]	Crosspost Message
+* [x]	Create Reaction
+* [x]	Delete Own Reaction
+* [x]	Delete User Reaction
+* [x]	Get Reactions
 * [ ]	Delete All Reactions
 * [ ]	Delete All Reactions for Emoji
 * [x]	Edit Message
