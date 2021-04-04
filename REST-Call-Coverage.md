@@ -5,11 +5,11 @@
 
 ## Channel
 
-* [ ]	Get Channel
+* [x]	Get Channel
 * [x]	Modify Channel
 * [x]	Delete/Close Channel
 * [ ]	Get Channel Messages
-* [ ]	Get Channel Message
+* [x]	Get Channel Message
 * [x]	Create Message
 * [ ]	Crosspost Message
 * [ ]	Create Reaction
@@ -44,7 +44,7 @@
 ## Guild
 
 * [x]	Create Guild
-* [ ]	Get Guild
+* [x]	Get Guild
 * [ ]	Get Guild Preview
 * [x]	Modify Guild
 * [x]	Delete Guild
