@@ -48,7 +48,7 @@
 * [ ]	Get Guild Preview
 * [x]	Modify Guild
 * [x]	Delete Guild
-* [ ]	Get Guild Channels
+* [x]	Get Guild Channels
 * [x]	Create Guild Channel
 * [x]	Modify Guild Channel Positions
 * [ ]	Get Guild Member
