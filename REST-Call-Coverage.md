@@ -20,7 +20,7 @@
 * [x]	Delete All Reactions for Emoji
 * [x]	Edit Message
 * [x]	Delete Message
-* [ ]	Bulk Delete Messages
+* [x]	Bulk Delete Messages
 * [ ]	Edit Channel Permissions
 * [ ]	Get Channel Invites
 * [ ]	Create Channel Invite
