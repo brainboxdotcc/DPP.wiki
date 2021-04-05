@@ -90,13 +90,13 @@
 
 ## Template
 
-* [ ]	Get Template
-* [ ]	Create Guild from Template
-* [ ]	Get Guild Templates
-* [ ]	Create Guild Template
-* [ ]	Sync Guild Template
-* [ ]	Modify Guild Template
-* [ ]	Delete Guild Template
+* [x]	Get Template
+* [x]	Create Guild from Template
+* [x]	Get Guild Templates
+* [x]	Create Guild Template
+* [x]	Sync Guild Template
+* [x]	Modify Guild Template
+* [x]	Delete Guild Template
 
 ## User
 
