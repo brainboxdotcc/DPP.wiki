@@ -22,7 +22,7 @@
 * [x]	Delete Message
 * [x]	Bulk Delete Messages
 * [x]	Edit Channel Permissions
-* [ ]	Get Channel Invites
+* [x]	Get Channel Invites
 * [ ]	Create Channel Invite
 * [ ]	Delete Channel Permission
 * [ ]	Follow News Channel
