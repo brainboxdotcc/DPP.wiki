@@ -37,9 +37,9 @@
 
 * [x]	List Guild Emojis
 * [x]	Get Guild Emoji
-* [ ]	Create Guild Emoji
-* [ ]	Modify Guild Emoji
-* [ ]	Delete Guild Emoji
+* [x]	Create Guild Emoji
+* [x]	Modify Guild Emoji
+* [x]	Delete Guild Emoji
 
 ## Guild
 
