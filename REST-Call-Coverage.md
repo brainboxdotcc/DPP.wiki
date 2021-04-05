@@ -24,7 +24,7 @@
 * [x]	Edit Channel Permissions
 * [x]	Get Channel Invites
 * [x]	Create Channel Invite
-* [ ]	Delete Channel Permission
+* [x]	Delete Channel Permission
 * [ ]	Follow News Channel
 * [ ]	Trigger Typing Indicator
 * [x]	Get Pinned Messages
