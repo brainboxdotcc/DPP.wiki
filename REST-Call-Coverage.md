@@ -23,7 +23,7 @@
 * [x]	Bulk Delete Messages
 * [x]	Edit Channel Permissions
 * [x]	Get Channel Invites
-* [ ]	Create Channel Invite
+* [x]	Create Channel Invite
 * [ ]	Delete Channel Permission
 * [ ]	Follow News Channel
 * [ ]	Trigger Typing Indicator
