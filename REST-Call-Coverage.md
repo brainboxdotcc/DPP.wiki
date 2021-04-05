@@ -85,8 +85,8 @@
 
 ## Invite
 
-* [ ]	Get Invite
-* [ ]	Delete Invite
+* [x]	Get Invite
+* [x]	Delete Invite
 
 ## Template
 
