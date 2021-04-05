@@ -30,8 +30,8 @@
 * [x]	Get Pinned Messages
 * [ ]	Add Pinned Channel Message
 * [ ]	Delete Pinned Channel Message
-* [ ]	Group DM Add Recipient
-* [ ]	Group DM Remove Recipient
+* [x]	Group DM Add Recipient
+* [x]	Group DM Remove Recipient
 
 ## Emoji
 
