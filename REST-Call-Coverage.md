@@ -27,7 +27,7 @@
 * [ ]	Delete Channel Permission
 * [ ]	Follow News Channel
 * [ ]	Trigger Typing Indicator
-* [ ]	Get Pinned Messages
+* [x]	Get Pinned Messages
 * [ ]	Add Pinned Channel Message
 * [ ]	Delete Pinned Channel Message
 * [ ]	Group DM Add Recipient
