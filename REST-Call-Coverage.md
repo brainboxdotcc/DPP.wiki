@@ -28,8 +28,8 @@
 * [x]	Follow News Channel
 * [x]	Trigger Typing Indicator
 * [x]	Get Pinned Messages
-* [ ]	Add Pinned Channel Message
-* [ ]	Delete Pinned Channel Message
+* [x]	Add Pinned Channel Message
+* [x]	Delete Pinned Channel Message
 * [x]	Group DM Add Recipient
 * [x]	Group DM Remove Recipient
 
