@@ -126,12 +126,12 @@
 * [x]	Create Webhook
 * [x]	Get Channel Webhooks
 * [x]	Get Guild Webhooks
-* [ ]	Get Webhook
-* [ ]	Get Webhook with Token
-* [ ]	Modify Webhook
-* [ ]	Modify Webhook with Token
-* [ ]	Delete Webhook
-* [ ]	Delete Webhook with Token
+* [x]	Get Webhook
+* [x]	Get Webhook with Token
+* [x]	Modify Webhook
+* [x]	Modify Webhook with Token
+* [x]	Delete Webhook
+* [x]	Delete Webhook with Token
 * [ ]	Execute Webhook
 * [ ]	Execute Slack-Compatible Webhook
 * [ ]	Execute GitHub-Compatible Webhook
