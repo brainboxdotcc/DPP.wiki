@@ -51,8 +51,8 @@
 * [x]	Get Guild Channels
 * [x]	Create Guild Channel
 * [x]	Modify Guild Channel Positions
-* [ ]	Get Guild Member
-* [ ]	List Guild Members
+* [x]	Get Guild Member
+* [x]	List Guild Members
 * [ ]	Add Guild Member
 * [ ]	Modify Guild Member
 * [ ]	Modify Current User Nick
