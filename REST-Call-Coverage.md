@@ -53,7 +53,7 @@
 * [x]	Modify Guild Channel Positions
 * [x]	Get Guild Member
 * [x]	List Guild Members
-* [ ]	Add Guild Member
+* [x]	Add Guild Member
 * [ ]	Modify Guild Member
 * [ ]	Modify Current User Nick
 * [ ]	Add Guild Member Role
