@@ -72,11 +72,10 @@
 * [x]	Begin Guild Prune
 * [x]	Get Guild Voice Regions
 * [x]	Get Guild Invites
-* [ ]	Get Guild Integrations
-* [ ]	Create Guild Integration
-* [ ]	Modify Guild Integration
-* [ ]	Delete Guild Integration
-* [ ]	Sync Guild Integration
+* [x]	Get Guild Integrations
+* [x]	Modify Guild Integration
+* [x]	Delete Guild Integration
+* [x]	Sync Guild Integration
 * [ ]	Get Guild Widget Settings
 * [ ]	Modify Guild Widget
 * [ ]	Get Guild Widget
