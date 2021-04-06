@@ -58,7 +58,7 @@
 * [x]	Modify Current User Nick
 * [x]	Add Guild Member Role
 * [x]	Remove Guild Member Role
-* [ ]	Remove Guild Member
+* [x]	Remove Guild Member
 * [ ]	Get Guild Bans
 * [ ]	Get Guild Ban
 * [ ]	Create Guild Ban
