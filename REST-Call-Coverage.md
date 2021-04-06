@@ -101,9 +101,9 @@
 
 * [x]	Get Current User
 * [x]	Get User
-* [ ]	Modify Current User
+* [x]	Modify Current User
 * [x]	Get Current User Guilds
-* [ ]	Leave Guild
+* [x]	Leave Guild
 * [ ]	Get User DMs
 * [ ]	Create DM
 * [ ]	Create Group DM
