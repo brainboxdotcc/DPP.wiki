@@ -110,6 +110,16 @@
 * [ ]	Create Group DM
 * [ ]	Get User Connections
 
+## Slash Commands
+
+* [ ] Register Command
+* [ ] Edit Command
+* [ ] Delete Command
+* [ ] Create interaction
+* [ ] Create follow-up message
+* [ ] Edit interaction
+* [ ] Edit follow-up message
+
 ## Voice
 
 * [ ]	List Voice Regions
