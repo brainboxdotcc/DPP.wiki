@@ -106,7 +106,6 @@
 * [x]	Leave Guild
 * [x]	Get User DMs
 * [x]	Create DM
-* [ ]	Create Group DM
 
 ## Slash Commands
 
