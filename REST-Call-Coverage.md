@@ -54,7 +54,7 @@
 * [x]	Get Guild Member
 * [x]	List Guild Members
 * [x]	Add Guild Member
-* [ ]	Modify Guild Member
+* [x]	Modify Guild Member
 * [ ]	Modify Current User Nick
 * [ ]	Add Guild Member Role
 * [ ]	Remove Guild Member Role
