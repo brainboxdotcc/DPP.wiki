@@ -70,7 +70,7 @@
 * [x]	Delete Guild Role
 * [x]	Get Guild Prune Count
 * [x]	Begin Guild Prune
-* [ ]	Get Guild Voice Regions
+* [x]	Get Guild Voice Regions
 * [ ]	Get Guild Invites
 * [ ]	Get Guild Integrations
 * [ ]	Create Guild Integration
@@ -122,7 +122,7 @@
 
 ## Voice
 
-* [ ]	List Voice Regions
+* [x]	List Voice Regions
 
 ## Webhook
 
