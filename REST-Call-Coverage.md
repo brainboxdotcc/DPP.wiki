@@ -123,9 +123,9 @@
 
 ## Webhook
 
-* [ ]	Create Webhook
-* [ ]	Get Channel Webhooks
-* [ ]	Get Guild Webhooks
+* [x]	Create Webhook
+* [x]	Get Channel Webhooks
+* [x]	Get Guild Webhooks
 * [ ]	Get Webhook
 * [ ]	Get Webhook with Token
 * [ ]	Modify Webhook
