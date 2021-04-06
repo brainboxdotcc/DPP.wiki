@@ -68,8 +68,8 @@
 * [x]	Modify Guild Role Positions
 * [x]	Modify Guild Role
 * [x]	Delete Guild Role
-* [ ]	Get Guild Prune Count
-* [ ]	Begin Guild Prune
+* [x]	Get Guild Prune Count
+* [x]	Begin Guild Prune
 * [ ]	Get Guild Voice Regions
 * [ ]	Get Guild Invites
 * [ ]	Get Guild Integrations
