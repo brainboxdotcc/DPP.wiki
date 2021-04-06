@@ -71,7 +71,7 @@
 * [x]	Get Guild Prune Count
 * [x]	Begin Guild Prune
 * [x]	Get Guild Voice Regions
-* [ ]	Get Guild Invites
+* [x]	Get Guild Invites
 * [ ]	Get Guild Integrations
 * [ ]	Create Guild Integration
 * [ ]	Modify Guild Integration
