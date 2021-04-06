@@ -76,11 +76,11 @@
 * [x]	Modify Guild Integration
 * [x]	Delete Guild Integration
 * [x]	Sync Guild Integration
-* [ ]	Get Guild Widget Settings
-* [ ]	Modify Guild Widget
-* [ ]	Get Guild Widget
-* [ ]	Get Guild Vanity URL
-* [ ]	Get Guild Widget Image
+* [x]	Get Guild Widget Settings
+* [x]	Modify Guild Widget
+* [x]	Get Guild Widget
+* [x]	Get Guild Vanity URL
+* [x]	Get Guild Widget Image
 
 ## Invite
 
