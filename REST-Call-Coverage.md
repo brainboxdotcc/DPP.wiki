@@ -104,10 +104,9 @@
 * [x]	Modify Current User
 * [x]	Get Current User Guilds
 * [x]	Leave Guild
-* [ ]	Get User DMs
-* [ ]	Create DM
+* [x]	Get User DMs
+* [x]	Create DM
 * [ ]	Create Group DM
-* [ ]	Get User Connections
 
 ## Slash Commands
 
