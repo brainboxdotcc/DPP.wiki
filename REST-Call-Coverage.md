@@ -1,7 +1,16 @@
-
 ## Audit Logs
 
 * [ ]	Get Guild Audit Log
+
+## Slash Commands
+
+* [ ] Register Command
+* [ ] Edit Command
+* [ ] Delete Command
+* [ ] Create interaction
+* [ ] Create follow-up message
+* [ ] Edit interaction
+* [ ] Edit follow-up message
 
 ## Channel
 
@@ -107,16 +116,6 @@
 * [x]	Get User DMs
 * [x]	Create DM
 
-## Slash Commands
-
-* [ ] Register Command
-* [ ] Edit Command
-* [ ] Delete Command
-* [ ] Create interaction
-* [ ] Create follow-up message
-* [ ] Edit interaction
-* [ ] Edit follow-up message
-
 ## Voice
 
 * [x]	List Voice Regions
@@ -132,8 +131,6 @@
 * [x]	Modify Webhook with Token
 * [x]	Delete Webhook
 * [x]	Delete Webhook with Token
-* [ ]	Execute Webhook
-* [ ]	Execute Slack-Compatible Webhook
-* [ ]	Execute GitHub-Compatible Webhook
-* [ ]	Edit Webhook Message
-* [ ]	Delete Webhook Message
+* [x]	Execute Webhook
+* [x]	Edit Webhook Message
+* [x]	Delete Webhook Message
