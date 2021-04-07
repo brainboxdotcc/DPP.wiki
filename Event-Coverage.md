@@ -12,6 +12,7 @@
 |resumed.cpp| [x] | [x]  |
 |guild_member_add.cpp| [x] | [x]  |
 |guild_member_remove.cpp| [x] | [x]  |
+|guild_members_chunk.cpp| [x] | [x]  |
 |message_delete.cpp| [x] | [x]  |
 |user_update.cpp| [x] | [x]  |
 |message_update.cpp| [x] | [x]  |
@@ -20,9 +21,9 @@
 |application_command_update.cpp| [ ] | [ ]  |
 |channel_pins_update.cpp| [ ] | [ ]  |
 |guild_ban_add.cpp| [ ] | [ ]  |
+|guild_ban_remove.cpp| [ ] | [ ]  |
 |guild_emojis_update.cpp| [ ] | [ ]  |
 |guild_integrations_update.cpp| [ ] | [ ]  |
-|guild_members_chunk.cpp| [ ] | [ ]  |
 |guild_role_create.cpp| [ ] | [ ]  |
 |guild_role_delete.cpp| [ ] | [ ]  |
 |guild_role_update.cpp| [ ] | [ ]  |
