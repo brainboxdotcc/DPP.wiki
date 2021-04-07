@@ -10,6 +10,9 @@
 |message_create.cpp| [x] | [x]  |
 |ready.cpp| [x] | [x]  |
 |resumed.cpp| [x] | [x]  |
+|guild_member_add.cpp| [x] | [x]  |
+|guild_member_remove.cpp| [x] | [x]  |
+|message_delete.cpp| [x] | [x]  |
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
@@ -17,8 +20,6 @@
 |guild_ban_add.cpp| [ ] | [ ]  |
 |guild_emojis_update.cpp| [ ] | [ ]  |
 |guild_integrations_update.cpp| [ ] | [ ]  |
-|guild_member_add.cpp| [ ] | [ ]  |
-|guild_member_remove.cpp| [ ] | [ ]  |
 |guild_members_chunk.cpp| [ ] | [ ]  |
 |guild_role_create.cpp| [ ] | [ ]  |
 |guild_role_delete.cpp| [ ] | [ ]  |
@@ -30,7 +31,6 @@
 |invite_create.cpp| [ ] | [ ]  |
 |invite_delete.cpp| [ ] | [ ]  |
 |message_delete_bulk.cpp| [ ] | [ ]  |
-|message_delete.cpp| [ ] | [ ]  |
 |message_reaction_add.cpp| [ ] | [ ]  |
 |message_reaction_remove_all.cpp| [ ] | [ ]  |
 |message_reaction_remove.cpp| [ ] | [ ]  |
