@@ -13,6 +13,7 @@
 |guild_member_add.cpp| [x] | [x]  |
 |guild_member_remove.cpp| [x] | [x]  |
 |message_delete.cpp| [x] | [x]  |
+|user_update.cpp| [x] | [x]  |
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
@@ -38,7 +39,6 @@
 |message_update.cpp| [ ] | [ ]  |
 |presence_update.cpp| [ ] | [ ]  |
 |typing_start.cpp| [ ] | [ ]  |
-|user_update.cpp| [ ] | [ ]  |
 |voice_server_update.cpp| [ ] | [ ]  |
 |voice_state_update.cpp| [ ] | [ ]  |
 |webhooks_update.cpp| [ ] | [ ]  |
