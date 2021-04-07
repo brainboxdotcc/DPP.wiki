@@ -1,6 +1,7 @@
 <h1>Welcome to the D++ wiki!</h1>
 
 <h2>Getting started</h2>
+* [[Frequently Asked Questions]]
 * [[Building on Linux]]
 * [[Building on Windows]]
 * [[Example Programs]]
