@@ -13,13 +13,13 @@ run `./test` for unit test cases.
 
 ## 3. Install to /usr/local/include and /usr/local/lib
 
-`sudo make install`
+    sudo make install
 
 ## 4. Installation to a different directory
 
 If you want to install the library, its dependendancies and header files to a different directory, specify this directory when running `cmake`:
 
-`cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install`
+    cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install
 
 Then once the build is complete, run `make install` to install to the location you specified.
 
@@ -27,7 +27,7 @@ Then once the build is complete, run `make install` to install to the location y
 
 Once installed to the /usr/local directory, you can make use of the library in standalone programs simply by including it and linking to it:
 
-   g++ -std=c++17 -I/usr/local/include -ldpp -lfmt -lspdlog mydppbot.cpp -o dppbot
+    g++ -std=c++17 -I/usr/local/include -ldpp -lfmt -lspdlog mydppbot.cpp -o dppbot
 
 The important flags in this command-line are:
 
