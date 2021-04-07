@@ -7,9 +7,9 @@
     
 Replace the number after -j with a number suitable for your setup, usually the same as the number of cores on your machine. `cmake` will fetch any dependencies that are required for you and ensure they are compiled alongside the library.
 
-## 2. Run test cases
+## 2. Optional: Run test cases
 
-run `./test` for unit test cases.
+run `./test` for unit test cases. You will need to create a `config.json` file in the directory above the executable file with a valid bot token in it. See the example file `config.example.json` for an example of the correct format.
 
 ## 3. Install to /usr/local/include and /usr/local/lib
 
