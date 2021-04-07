@@ -13,7 +13,7 @@ run `./test` for unit test cases.
 
 ## 3. Install to /usr/local/include and /usr/local/lib
 
-`make install`
+`sudo make install`
 
 ## 4. Installation to a different directory
 
