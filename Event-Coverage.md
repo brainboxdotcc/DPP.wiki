@@ -14,6 +14,7 @@
 |guild_member_remove.cpp| [x] | [x]  |
 |message_delete.cpp| [x] | [x]  |
 |user_update.cpp| [x] | [x]  |
+|message_update.cpp| [x] | [x]  |
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
@@ -36,7 +37,6 @@
 |message_reaction_remove_all.cpp| [ ] | [ ]  |
 |message_reaction_remove.cpp| [ ] | [ ]  |
 |message_reaction_remove_emoji.cpp| [ ] | [ ]  |
-|message_update.cpp| [ ] | [ ]  |
 |presence_update.cpp| [ ] | [ ]  |
 |typing_start.cpp| [ ] | [ ]  |
 |voice_server_update.cpp| [ ] | [ ]  |
