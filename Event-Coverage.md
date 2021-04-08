@@ -3,7 +3,7 @@
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
-|guild_integrations_update.cpp| [ ] | [ ]  |
+|guild_integrations_update.cpp| [x] | [x]  |
 |integration_create.cpp| [ ] | [ ]  |
 |integration_delete.cpp| [ ] | [ ]  |
 |integration_update.cpp| [ ] | [ ]  |
