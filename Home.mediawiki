@@ -8,6 +8,7 @@
 
 <h2>Reference</h2>
 * [[Doxygen Reference|https://brainbox.cc/dppdocs/]]
+* [[Library Types, Classes and Structs]]
 * [[REST Call Coverage]]
 * [[Event Handlers]]
 
