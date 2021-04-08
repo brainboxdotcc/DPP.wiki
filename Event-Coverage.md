@@ -8,12 +8,12 @@
 |integration_delete.cpp| [ ] | [ ]  |
 |integration_update.cpp| [ ] | [ ]  |
 |interaction_create.cpp| [ ] | [ ]  |
-|invite_create.cpp| [ ] | [ ]  |
-|invite_delete.cpp| [ ] | [ ]  |
 |presence_update.cpp| [ ] | [ ]  |
 |voice_server_update.cpp| [ ] | [ ]  |
 |voice_state_update.cpp| [ ] | [ ]  |
 |webhooks_update.cpp| [ ] | [ ]  |
+|invite_create.cpp| [x] | [x]  |
+|invite_delete.cpp| [x] | [x]  |
 |message_delete_bulk.cpp| [x] | [x]  |
 |channel_create.cpp| [x] | [x]  |
 |channel_delete.cpp| [x] | [x]  |
