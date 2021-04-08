@@ -39,7 +39,7 @@
 * [[on_message_reaction_remove_emoji]]
 * [[on_typing_start]]
 
-## Unimplemented
+<h2>Unimplemented</h2>
 
 * [[on_interaction_create]]
 * [[on_application_command_create]]
