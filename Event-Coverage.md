@@ -23,6 +23,10 @@
 |guild_role_delete.cpp| [x] | [x]  |
 |guild_role_update.cpp| [x] | [x]  |
 |guild_emojis_update.cpp| [x] | [x]  |
+|message_reaction_add.cpp| [x] | [x]  |
+|message_reaction_remove_all.cpp| [x] | [x]  |
+|message_reaction_remove.cpp| [x] | [x]  |
+|message_reaction_remove_emoji.cpp| [x] | [x]  |
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
@@ -34,10 +38,6 @@
 |invite_create.cpp| [ ] | [ ]  |
 |invite_delete.cpp| [ ] | [ ]  |
 |message_delete_bulk.cpp| [ ] | [ ]  |
-|message_reaction_add.cpp| [ ] | [ ]  |
-|message_reaction_remove_all.cpp| [ ] | [ ]  |
-|message_reaction_remove.cpp| [ ] | [ ]  |
-|message_reaction_remove_emoji.cpp| [ ] | [ ]  |
 |presence_update.cpp| [ ] | [ ]  |
 |typing_start.cpp| [ ] | [ ]  |
 |voice_server_update.cpp| [ ] | [ ]  |
