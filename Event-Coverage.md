@@ -1,12 +1,12 @@
 | Event File           | Populate | Dispatch | 
 | -------------------- | -------- | -------- |
 |presence_update.cpp| [ ] | [ ]  |
-|voice_server_update.cpp| [ ] | [ ]  |
-|voice_state_update.cpp| [ ] | [ ]  |
 |interaction_create.cpp| [ ] | [ ]  |
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
+|voice_server_update.cpp| [x] | [x]  |
+|voice_state_update.cpp| [x] | [x]  |
 |integration_create.cpp| [x] | [x]  |
 |integration_delete.cpp| [x] | [x]  |
 |integration_update.cpp| [x] | [x]  |
