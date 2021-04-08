@@ -22,10 +22,10 @@
 |guild_role_create.cpp| [x] | [x]  |
 |guild_role_delete.cpp| [x] | [x]  |
 |guild_role_update.cpp| [x] | [x]  |
+|guild_emojis_update.cpp| [x] | [x]  |
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
-|guild_emojis_update.cpp| [ ] | [ ]  |
 |guild_integrations_update.cpp| [ ] | [ ]  |
 |integration_create.cpp| [ ] | [ ]  |
 |integration_delete.cpp| [ ] | [ ]  |
