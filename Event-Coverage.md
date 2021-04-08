@@ -11,7 +11,7 @@
 |presence_update.cpp| [ ] | [ ]  |
 |voice_server_update.cpp| [ ] | [ ]  |
 |voice_state_update.cpp| [ ] | [ ]  |
-|webhooks_update.cpp| [ ] | [ ]  |
+|webhooks_update.cpp| [x] | [x]  |
 |invite_create.cpp| [x] | [x]  |
 |invite_delete.cpp| [x] | [x]  |
 |message_delete_bulk.cpp| [x] | [x]  |
