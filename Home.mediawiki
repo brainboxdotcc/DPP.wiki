@@ -9,7 +9,7 @@
 <h2>Reference</h2>
 * [[Doxygen Reference|https://brainbox.cc/dppdocs/]]
 * [[REST Call Coverage]]
-* [[Event Coverage]]
+* [[Event Handlers]]
 
 <h2>Architecture</h2>
 * [[Clusters, Shards and Guilds]]
