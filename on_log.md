@@ -1,6 +1,6 @@
 # on_log
-## Receives messages from the library for output to a log system
-### Parameter: `log_t`
+Receives messages from the library for output to a log system
+### Parameter Type: `log_t`
 
 | Variable | Type | Details |
 |----------|------|---------|
