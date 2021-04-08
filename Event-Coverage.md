@@ -3,7 +3,6 @@
 |application_command_create.cpp| [ ] | [ ]  |
 |application_command_delete.cpp| [ ] | [ ]  |
 |application_command_update.cpp| [ ] | [ ]  |
-|guild_integrations_update.cpp| [x] | [x]  |
 |integration_create.cpp| [ ] | [ ]  |
 |integration_delete.cpp| [ ] | [ ]  |
 |integration_update.cpp| [ ] | [ ]  |
@@ -11,6 +10,7 @@
 |presence_update.cpp| [ ] | [ ]  |
 |voice_server_update.cpp| [ ] | [ ]  |
 |voice_state_update.cpp| [ ] | [ ]  |
+|guild_integrations_update.cpp| [x] | [x]  |
 |webhooks_update.cpp| [x] | [x]  |
 |invite_create.cpp| [x] | [x]  |
 |invite_delete.cpp| [x] | [x]  |
